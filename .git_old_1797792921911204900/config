@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	name = BINE DISHANTH
+	email = dishanthbine@gmail.com
+[remote "origin"]
+	url = https://github.com/Dishanth-Bine/asterisk-lab.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
